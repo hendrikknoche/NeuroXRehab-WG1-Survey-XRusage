@@ -2,6 +2,10 @@
 .Rhistory
 .Rapp.history
 
+#data folder
+data/*
+!data/.gitkeep
+
 # Session Data files
 .RData
 .RDataTmp
@@ -53,3 +57,4 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+.positai
