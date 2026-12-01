@@ -5,6 +5,9 @@
 #data folder
 data/*
 !data/.gitkeep
+figures/*
+!figures/.gitkeep
+
 
 # Session Data files
 .RData
